@@ -30,3 +30,5 @@ build/
 *.pkl
 *.joblib
 *.h5
+
+CLAUDE.md
